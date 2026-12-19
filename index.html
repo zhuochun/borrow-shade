@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ffbc32'/%3E%3Cpath d='M2 16h28a14 14 0 0 1-28 0' fill='%23175651'/%3E%3C/svg%3E">
+<title>In Shadow · 牛车水</title>
+<link rel="stylesheet" href="./game.css">
+<link rel="stylesheet" href="./sun.css">
+<main id="game" class="cover">
+<svg id="map" tabindex="0" xmlns="http://www.w3.org/2000/svg" aria-label="牛车水，按住拖动、点击街面或用方向键和 WASD 移动"></svg>
+<div id="hud">
+  <div id="weather" aria-hidden="true"><b id="heatMark">☀</b><span><i id="heatFill"></i></span></div>
+  <div id="stick" aria-hidden="true" hidden><i id="thumb"></i></div>
+  <div class="vitals"><b aria-hidden="true">♥</b><div id="bar" aria-label="体力"><div id="fill"></div></div><span id="stamp"></span></div>
+  <div id="dial"><svg viewBox="0 0 154 36" aria-label="赴约进度">
+    <path d="M10 28 Q77 -9 144 28" fill="none" stroke="#fff0bd" stroke-width="2"/>
+    <path id="flag" d="M144 29V10l-12 4 12 4" fill="#ff7755" stroke="#fff3ca" stroke-width="2"/>
+    <circle id="sun" r="6" fill="#ffc82a" stroke="#fffae0" stroke-width="2"/>
+  </svg></div>
+  <div id="lateNote" hidden>快到约定的时候了</div><div id="numbers" hidden></div>
+  <button id="pause" aria-label="暂停">Ⅱ</button>
+  <svg id="mini" viewBox="0 0 410 355" aria-label="黄点是游客，红点是下一站"></svg>
+  <div id="target"><small id="place"></small><strong id="status"></strong></div>
+  <div id="tip" aria-live="polite"></div>
+</div>
+<aside id="postcard" hidden><b>牛车水 · 散步手账</b><span id="caption"></span></aside>
+<button id="collect" hidden></button>
+<div id="layer">
+  <article id="panel" role="dialog" aria-modal="true" aria-labelledby="headline">
+    <div id="tag"></div>
+    <h1 id="headline"></h1>
+    <div id="art"></div>
+    <div id="copy"></div>
+    <div id="review" hidden></div>
+    <button id="action"></button>
+    <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg>旅行设置</button>
+    <div id="record"></div>
+    <button id="back">返回首页</button>
+  </article>
+</div>
+</main>
+<dialog id="options" aria-labelledby="optTitle">
+  <form id="preferences" method="dialog">
+    <h2 id="optTitle">旅行设置</h2>
+    <label>出发时刻 <input id="clock" type="time" min="10:00" max="12:00"></label>
+    <small>10:00–12:00 · 留空随机</small> <button id="system" type="button">随机出发</button>
+    <label>脚步和音效<input type="range" id="sound" aria-label="音效音量"></label>
+    <label>街头环境音<input type="range" id="ambient" aria-label="环境音量"></label>
+    <small>音量滑到最左端即可静音</small>
+    <label>点击行走时固定镜头方向<input type="checkbox" id="fixed"></label>
+    <label>热浪与降温特效<input type="checkbox" id="heat"></label>
+    <label>操作与日晒文字提示<input type="checkbox" id="hints"></label>
+    <label>显示体力、日照时刻和用时<input type="checkbox" id="data"></label>
+    <button type="submit">保存设置</button>
+  </form>
+</dialog>
+<script src="./rules.js"></script>
+<script src="./city.js"></script>
+<script src="./traveler.js"></script>
+<script src="./district.js"></script>
+<script src="./journal.js"></script>
+<script src="./walk.js"></script>
+</html>

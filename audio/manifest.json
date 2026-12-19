@@ -1,0 +1,132 @@
+{
+  "sampleRate": 24000,
+  "format": "wav-pcm16-mono",
+  "assets": [
+    {
+      "file": "step-1.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.145,
+      "bytes": 7002,
+      "recommendedGain": 0.55,
+      "description": "石板路轻脚步（轮播变体）"
+    },
+    {
+      "file": "step-2.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.145,
+      "bytes": 7002,
+      "recommendedGain": 0.55,
+      "description": "石板路轻脚步（轮播变体）"
+    },
+    {
+      "file": "step-3.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.145,
+      "bytes": 7002,
+      "recommendedGain": 0.55,
+      "description": "石板路轻脚步（轮播变体）"
+    },
+    {
+      "file": "step-4.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.145,
+      "bytes": 7002,
+      "recommendedGain": 0.55,
+      "description": "石板路轻脚步（轮播变体）"
+    },
+    {
+      "file": "stamp.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.36,
+      "bytes": 17324,
+      "recommendedGain": 0.75,
+      "description": "木质印章落纸盖章声"
+    },
+    {
+      "file": "shade-enter.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.56,
+      "bytes": 26924,
+      "recommendedGain": 0.75,
+      "description": "躲进阴影的清凉轻风与柔和风铃"
+    },
+    {
+      "file": "sun-enter.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.38,
+      "bytes": 18284,
+      "recommendedGain": 0.75,
+      "description": "踏入烈日时的轻柔暖光提示"
+    },
+    {
+      "file": "landmark-chime.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.25,
+      "bytes": 60044,
+      "recommendedGain": 0.75,
+      "description": "抵达地标：复古相机快门 + 温暖木琴琶音"
+    },
+    {
+      "file": "ui-click.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.085,
+      "bytes": 4124,
+      "recommendedGain": 0.75,
+      "description": "手账按钮/翻页轻触木质感点击音"
+    },
+    {
+      "file": "warn-late.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.05,
+      "bytes": 50444,
+      "recommendedGain": 0.75,
+      "description": "快到赴约时间的柔和怀表双响提醒"
+    },
+    {
+      "file": "win.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 2.25,
+      "bytes": 108044,
+      "recommendedGain": 0.75,
+      "description": "集齐三枚印章通关的温暖手账庆祝乐段"
+    },
+    {
+      "file": "fail.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.4,
+      "bytes": 67244,
+      "recommendedGain": 0.75,
+      "description": "体力耗尽/错过约定的温柔叹息小乐段"
+    },
+    {
+      "file": "ambience-sun.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 10.0,
+      "bytes": 480044,
+      "recommendedGain": 0.45,
+      "description": "阳光下牛车水街道氛围（10s 无缝循环：轻暖风+远蝉+零星鸟鸣）"
+    },
+    {
+      "file": "ambience-shade.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 10.0,
+      "bytes": 480044,
+      "recommendedGain": 0.45,
+      "description": "阴影下骑楼与树荫清凉氛围（10s 无缝循环：静谧微风+树叶+远风铃）"
+    }
+  ]
+}
