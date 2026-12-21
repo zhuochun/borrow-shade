@@ -75,6 +75,51 @@
       "description": "抵达地标：复古相机快门 + 温暖木琴琶音"
     },
     {
+      "file": "shutter.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.32,
+      "bytes": 15404,
+      "recommendedGain": 0.75,
+      "description": "独立拍立得快门与出片滑纸声（打卡闪白/保存明信片）"
+    },
+    {
+      "file": "tea-sip.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.92,
+      "bytes": 44204,
+      "recommendedGain": 0.75,
+      "description": "老字号凉茶铺清热喝茶声（瓷杯轻碰+清凉水韵+舒缓铃音）"
+    },
+    {
+      "file": "sticker-cat.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.86,
+      "bytes": 41324,
+      "recommendedGain": 0.75,
+      "description": "收集「午睡的橘猫」隐藏贴纸彩蛋声（温柔猫叫+贴纸清脆入册）"
+    },
+    {
+      "file": "sticker-collect.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.58,
+      "bytes": 27882,
+      "recommendedGain": 0.75,
+      "description": "通用隐藏手账贴纸收入声（纸感轻贴+明亮双音）"
+    },
+    {
+      "file": "brisk-start.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.21,
+      "bytes": 10124,
+      "recommendedGain": 0.75,
+      "description": "短距快步冲刺起步轻音（轻巧提速衣风+脚步蹬地）"
+    },
+    {
       "file": "ui-click.wav",
       "bus": "sfx",
       "loop": false,

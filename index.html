@@ -1,61 +1,85 @@
 <!doctype html>
 <html lang="zh-Hans">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ffbc32'/%3E%3Cpath d='M2 16h28a14 14 0 0 1-28 0' fill='%23175651'/%3E%3C/svg%3E">
-<title>In Shadow · 牛车水</title>
+<title>踩影子 · Borrowing Shade</title>
 <link rel="stylesheet" href="./game.css">
 <link rel="stylesheet" href="./sun.css">
 <main id="game" class="cover">
-<svg id="map" tabindex="0" xmlns="http://www.w3.org/2000/svg" aria-label="牛车水，按住拖动、点击街面或用方向键和 WASD 移动"></svg>
+<div id="notice" role="status" hidden></div>
+<canvas id="map" tabindex="-1" aria-label="点街面散步，长按快跑，也可以拖动或用方向键、WASD 移动"></canvas>
 <div id="hud">
-  <div id="weather" aria-hidden="true"><b id="heatMark">☀</b><span><i id="heatFill"></i></span></div>
   <div id="stick" aria-hidden="true" hidden><i id="thumb"></i></div>
-  <div class="vitals"><b aria-hidden="true">♥</b><div id="bar" aria-label="体力"><div id="fill"></div></div><span id="stamp"></span></div>
+  <div class="vitals"><svg aria-hidden="true" viewBox="0 0 26 24"><path d="M13 22Q1 14 1 7C1 1 9-2 13 5C18-2 25 1 25 7Q25 14 13 22" fill="#d4563d"/><path d="M5 8Q5 5 8 5" fill="none" stroke="#fff2d2" stroke-linecap="round" stroke-width="2"/></svg><div id="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-label="体力"><div id="fill"></div></div><span id="stamp"></span></div>
   <div id="dial"><svg viewBox="0 0 154 36" aria-label="赴约进度">
-    <path d="M10 28 Q77 -9 144 28" fill="none" stroke="#fff0bd" stroke-width="2"/>
+    <path d="M10 28 Q77 -9 144 28" fill="none" stroke="#fff6db" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="10" cy="28" r="2.5" fill="#fff6db"/>
     <path id="flag" d="M144 29V10l-12 4 12 4" fill="#ff7755" stroke="#fff3ca" stroke-width="2"/>
-    <circle id="sun" r="6" fill="#ffc82a" stroke="#fffae0" stroke-width="2"/>
+    <g id="sun" stroke-linecap="round"><circle r="5.8" fill="#ffc82a" stroke="#fffde6" stroke-width="1.6"/><path d="M0-8V-10M0 8V10M8 0H10M-8 0H-10M6 6l1 1M-6-6l-1-1M-6 6l-1 1M6-6l1-1" stroke="#fff5c1" stroke-width="1.6"/></g>
   </svg></div>
-  <div id="lateNote" hidden>快到约定的时候了</div><div id="numbers" hidden></div>
-  <button id="pause" aria-label="暂停">Ⅱ</button>
-  <svg id="mini" viewBox="0 0 410 355" aria-label="黄点是游客，红点是下一站"></svg>
+  <div id="lateNote" hidden></div><div id="numbers" hidden></div>
+  <div class="map-note">
+    <svg id="mini" viewBox="0 0 410 355" role="img" aria-label="散步地图"></svg>
+    <button id="pause" aria-label="暂停" title="歇一歇"><svg viewBox="0 0 34 42" aria-hidden="true">
+      <path d="M2 1h30v39L17 33 2 40Z" stroke="#1d544d" fill="#32675e"/>
+      <path d="M6 2v32M28 2v32" stroke="#a7c4ae" stroke-dasharray="2 2"/>
+      <path d="M14 12v10m6-10v10" stroke="#fff7df" stroke-width="3.5" stroke-linecap="round"/>
+    </svg></button>
+  </div>
+  <span id="pin" hidden aria-hidden="true"><svg viewBox="0 0 47 55">
+    <path d="M7 50L6 5Q15 0 24 4T43 5L36 17L44 29Q31 32 22 28T7 29Z" fill="#cf452c" stroke="#fff5d5" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M7 50L6 6" stroke="#91532c" stroke-width="2.1" stroke-linecap="round"/>
+    <text x="22" y="23" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="20" fill="#fff8da"></text>
+  </svg></span>
   <div id="target"><small id="place"></small><strong id="status"></strong></div>
-  <div id="tip" aria-live="polite"></div>
+  <div id="hint" hidden></div>
 </div>
-<aside id="postcard" hidden><b>牛车水 · 散步手账</b><span id="caption"></span></aside>
-<button id="collect" hidden></button>
+<aside id="postcard" aria-labelledby="photoTitle" hidden>
+  <b id="photoTitle" class="visually-hidden"></b>
+  <div id="print">
+    <canvas id="paper" width="1800" height="1560" role="img"></canvas>
+    <canvas id="seal" width="440" height="440" aria-hidden="true" hidden></canvas>
+  </div>
+  <div class="mail">
+    <span id="caption"></span>
+    <button id="collect"></button>
+    <button id="savePhoto" class="save">保存明信片</button>
+  </div>
+</aside>
 <div id="layer">
   <article id="panel" role="dialog" aria-modal="true" aria-labelledby="headline">
     <div id="tag"></div>
     <h1 id="headline"></h1>
     <div id="art"></div>
     <div id="copy"></div>
+    <a id="preview" hidden href="http://127.0.0.1:8765/">http://127.0.0.1:8765/</a>
     <div id="review" hidden></div>
+    <div id="catalog" hidden></div>
     <button id="action"></button>
-    <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg>旅行设置</button>
+    <button id="souvenir" class="save" hidden>保存明信片</button>
+    <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg>手账设置</button>
     <div id="record"></div>
-    <button id="back">返回首页</button>
+    <button id="again" hidden>按原时刻再走一趟</button>
+    <button id="back">回到封面</button>
   </article>
 </div>
 </main>
 <dialog id="options" aria-labelledby="optTitle">
   <form id="preferences" method="dialog">
-    <h2 id="optTitle">旅行设置</h2>
-    <label>出发时刻 <input id="clock" type="time" min="10:00" max="12:00"></label>
-    <small>10:00–12:00 · 留空随机</small> <button id="system" type="button">随机出发</button>
-    <label>脚步和音效<input type="range" id="sound" aria-label="音效音量"></label>
-    <label>街头环境音<input type="range" id="ambient" aria-label="环境音量"></label>
-    <small>音量滑到最左端即可静音</small>
-    <label>点击行走时固定镜头方向<input type="checkbox" id="fixed"></label>
-    <label>热浪与降温特效<input type="checkbox" id="heat"></label>
-    <label>操作与日晒文字提示<input type="checkbox" id="hints"></label>
-    <label>显示体力、日照时刻和用时<input type="checkbox" id="data"></label>
-    <button type="submit">保存设置</button>
+    <h2 id="optTitle">手账设置</h2>
+    <label>脚步与音效<input type="range" id="sound" min="0" max="100" aria-label="脚步与音效"></label>
+    <label>街头氛围音<input type="range" id="ambient" min="0" max="100" aria-label="街头氛围音"></label>
+    <label>减少动效<input type="checkbox" id="reduced"></label>
+    <button type="submit">记好了</button>
   </form>
 </dialog>
+<dialog id="photoSheet" aria-labelledby="sheetNote">
+  <img id="photoPreview" alt="">
+  <p id="sheetNote">长按图片存进相册</p>
+  <form method="dialog"><button type="submit">收好</button></form>
+</dialog>
 <script src="./rules.js"></script>
-<script src="./city.js"></script>
 <script src="./traveler.js"></script>
 <script src="./district.js"></script>
 <script src="./journal.js"></script>
