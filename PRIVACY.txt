@@ -1,0 +1,102 @@
+踩影子 · Borrowing Shade
+隐私说明 / Privacy notice · 2026-12-25
+English follows below.
+
+《踩影子》由我在新加坡独立运营。无需注册，关闭统计也能玩完整游戏。
+
+如何关闭统计
+主站的试玩统计默认开启，打开游戏时就可能发送首次事件。点封面提示里的
+「关闭统计」，或在封面、暂停页的「手账设置」中关闭「试玩统计」。
+提示自动消失或点「×」收起提示，都不会改变统计设置。
+关闭后停止后续发送，已发送的事件不会自动删除。
+
+主站用浏览器本地存储记住退出选择，中英文版共用。清除网站数据、
+更换浏览器或设备后需要重新设置。若浏览器发出全局隐私控制（GPC）
+或请勿跟踪（DNT）信号，统计保持关闭。itch 嵌入版默认关闭。
+如要重新开启，请在首次出发前进入设置，已出发时先刷新页面。
+
+统计内容与用途
+我用这些数据了解玩家能否顺利开局、关卡难度和导出功能是否好用。
+在适用的情况下，我依据改进游戏的正当利益处理这些数据。
+统计服务 PostHog 在美国处理以下信息：
+
+· 打开游戏、开始或中断散步、盖章、通关或失败、导出和分享按钮点击。
+· 事件时间、游戏版本、平台、语言、设备类别、入口类型、WebGL 支持情况。
+· 章节、尝试次数、开局原因、出发时段、游戏时长、盖章顺序、结局、导出方式。
+· 体力和时间余量、借荫、快跑与停留比例、是否补给、结算街区和终点距离分组。
+· 链接上的来源和媒介标记。无法确认图片是否已保存或朋友是否收到分享。
+
+试玩统计不使用 Cookie。PostHog 会处理 IP 地址、浏览器信息和主机名，
+生成每天变化的标识，用于当日去重。试玩事件保留 1 年，用于比较不同版本的表现。
+游戏不会把邮箱、存档、移动轨迹、照片或完整页面网址作为统计字段发送，
+也不录屏、不建立广告画像。导出操作不能证明你已将图片分享给别人。
+
+本地数据与其他服务
+· 进度和偏好保存在当前浏览器。清除网站数据也会清除本地存档。
+· GitHub Pages 提供网页托管，会出于安全目的记录访问 IP。
+· 打开手账尾页或展开第二章通关页的订阅栏时，会从 Kit 加载表单。
+  Kit 会收到网络请求信息，可能使用自己的 Cookie。只有提交表单才会
+  订阅新章邮件。可通过邮件中的链接退订。订阅与试玩统计互相独立。
+
+如有隐私问题，或希望查询、更正、删除数据，请通过「手账设置」中的
+「意见反馈」联系我。由于统计没有绑定账号，我可能无法定位某次试玩。
+
+
+Borrowing Shade · Privacy notice
+
+I run this independent game from Singapore. No account is required.
+You can play the whole game with statistics turned off.
+
+How to turn off statistics
+Play statistics are on by default on the main website. An opening event
+may be sent as soon as the game loads. Choose “Turn off” in the cover notice
+or switch off “Play statistics” in Settings on the cover or pause screen.
+Turning off statistics stops future events. It does not delete events
+already sent. Closing the notice or letting it fade leaves your settings unchanged.
+
+The website remembers your opt-out in this browser’s local storage across
+both languages. Choose again if you clear site data or change browser or
+device. Statistics stay off when your browser signals Global Privacy Control
+(GPC) or Do Not Track (DNT). They are off by default in the itch embed.
+To turn them back on, open Settings before your first walk. Reload the
+page first if you have already started a walk.
+
+What I measure and why
+I use statistics to improve the start of the game, balance the chapters
+and check whether exports work. Where applicable, I rely on my legitimate
+interest in improving the game. PostHog processes the following in the US:
+
+· Opens, starts, interruptions, stamps, outcomes, export attempts and share clicks.
+· Event time, version, platform, language, device category, referral category
+  and WebGL support.
+· Chapter, attempts, start reason, departure window, play time, stamp order,
+  remaining stamina and time, shade, sprint and idle proportions, recovery
+  use, ending street or district, distance band and export method.
+· Source and medium labels on links. We cannot confirm saves or delivery.
+
+Play statistics use no cookies. PostHog processes IP addresses, browser
+information and the hostname to create a daily identifier for counting
+visitors. The identifier changes daily. Play events are kept for one year
+to compare different versions of the game.
+The game excludes email addresses, saved games, movement paths, photos
+and full page URLs from event fields. It does not record your screen or
+build advertising profiles. An export does not prove you shared an image.
+
+Local data and other services
+· Progress and preferences stay in this browser. Clearing site data also
+  clears your saved game.
+· GitHub Pages hosts the site and logs IP addresses for security.
+· Opening the last journal page or expanding the newsletter section after
+  Chapter 2 loads a form from Kit. Kit receives network request information
+  and may use its own cookies. Joining the mailing list requires submitting
+  the form. Unsubscribe using the link in an email. Your subscription is
+  separate from play statistics.
+
+For privacy questions or requests to access, correct or delete data,
+contact me via “Send feedback” in Settings. Without a player account,
+I may be unable to identify events from a particular walk.
+
+服务商 / Service providers
+https://posthog.com/tutorials/cookieless-tracking
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+https://kit.com/privacy

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hans" data-entry="zh">
 <head>
-<meta charset="utf-8"><meta name="build-id" content="kit-bilingual-20261225-c2ee7dede9-dirty-6936b5ccee3e-1ffddc12"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="build-id" content="v20261225-1915-demo-6850453bea-clean-9e76b51a8b26-2113454c"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <base href="../">
 <link rel="manifest" href="./app-zh.webmanifest">
@@ -28,7 +28,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<script>window.gameConfig={"publicUrl":"https://www.bicrement.com/borrowing-shade/","version":"kit-bilingual-20261225","kitForms":{"zh":"https://bicrement.kit.com/167320fced/index.js","en":"https://bicrement.kit.com/b400089f9e/index.js"},"feedbackUrl":"mailto:stone1551@gmail.com?subject=Borrowing%20Shade","itchUrl":"","posthog":{"token":"phc_oDxCoaNFA2Yc7Awn4BgzE95ASLGtqFdVWisnnrUEHLun","host":"https://us.i.posthog.com"}}</script>
+<script>window.gameConfig={"publicUrl":"https://www.bicrement.com/borrowing-shade/","version":"v20261225-1915-demo","kitForms":{"zh":"https://bicrement.kit.com/167320fced/index.js","en":"https://bicrement.kit.com/b400089f9e/index.js"},"feedbackUrl":"mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback","itchUrl":"","posthog":{"token":"phc_oDxCoaNFA2Yc7Awn4BgzE95ASLGtqFdVWisnnrUEHLun","host":"https://us.i.posthog.com"}}</script>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
@@ -39,9 +39,8 @@
 <body>
 <main id="game" class="cover">
 <div id="notice" role="status" hidden></div>
-<canvas id="map" tabindex="-1" data-label="map" aria-label="点地面走，长按跑。触屏单指拖动行走，双指横拖转视角。鼠标拖动转视角，方向键或 WASD 移动，按住 Shift 跑。"></canvas>
+<canvas id="map" tabindex="-1" data-label="map" aria-label="点地面走，长按跑。双指横拖或拖动鼠标转视角，方向键或 WASD 移动，按住 Shift 跑。"></canvas>
 <div id="hud">
-  <div id="stick" aria-hidden="true" hidden><i id="thumb"></i></div>
   <div class="vitals"><svg aria-hidden="true" viewBox="0 0 26 24"><path d="M13 22Q1 14 1 7C1 1 9-2 13 5C18-2 25 1 25 7Q25 14 13 22" fill="#d4563d"/><path d="M5 8Q5 5 8 5" fill="none" stroke="#fff2d2" stroke-linecap="round" stroke-width="2"/></svg><div id="bar" role="meter" aria-valuemin="0" aria-valuemax="100" data-label="energy" aria-label="体力"><div id="fill"></div></div><span id="stamp"></span></div>
   <div id="dial"><svg id="sunDial" role="img" viewBox="0 0 154 36" data-label="progress" aria-label="赴约倒计时">
     <path d="M10 28 Q77 -9 144 28" fill="none" stroke="#fff6db" stroke-width="1.5" stroke-dasharray="3 2"/>
@@ -58,12 +57,8 @@
       <path d="M14 12v10m6-10v10" stroke="#fff7df" stroke-width="3.5" stroke-linecap="round"/>
     </svg></button>
   </div>
-  <span id="pin" hidden aria-hidden="true"><svg viewBox="0 0 47 55">
-    <path d="M7 50L6 5Q15 0 24 4T43 5L36 17L44 29Q31 32 22 28T7 29Z" fill="#cf452c" stroke="#fff5d5" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M7 50L6 6" stroke="#91532c" stroke-width="2.1" stroke-linecap="round"/>
-    <text x="22" y="23" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="20" fill="#fff8da"></text>
-  </svg></span>
-  <div id="target"><small><span id="place"></span><span id="cooling" data-copy="cooling" hidden>Cooling down</span></small><strong id="status"></strong></div>
+  <span id="pin" hidden aria-hidden="true"></span>
+  <div id="target"><small><span id="place"></span><span id="cooling" data-copy="cooling" hidden>Cooling down</span></small></div>
   <div id="hint" hidden></div>
 </div>
 <aside id="postcard" aria-labelledby="photoTitle" hidden>
@@ -125,6 +120,12 @@
     </details>
     <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg><span data-copy="settings">手账设置</span></button>
     <div id="record"></div>
+    <div id="playNotice" hidden>
+      <span role="status" data-copy="statsNotice">试玩统计已开启</span>
+      <a href="./PRIVACY.txt" target="_blank" rel="noopener noreferrer" data-copy="privacyLink">隐私说明</a>
+      <button id="stopStats" aria-describedby="statsHelp" data-copy="statsStop">关闭统计</button>
+      <button id="dismissStats" data-label="statsDismiss" aria-label="收起提示">×</button>
+    </div>
     <button id="again" hidden><span data-copy="again">按原时间重新出发</span></button>
     <button id="back"><span data-copy="cover">回到封面</span></button>
     <button id="quickLang" hidden>EN / 中文</button>
@@ -152,12 +153,13 @@
     <label><span data-copy="ambient">街头环境音</span><input type="range" id="ambient" min="0" max="100" data-label="ambient" aria-label="街头环境音"></label>
     <label><span data-copy="motion">减少动效</span><input type="checkbox" id="reduced"></label>
     <div hidden>
-      <label><span data-copy="consent">允许本页统计试玩情况</span><input type="checkbox" id="analyticsConsent" autocomplete="off"></label>
-      <small><span data-copy="privacy">出发前可开启，随时可关闭。使用 PostHog，不使用 Cookie。</span></small>
+      <label><span data-copy="consent">试玩统计</span><input type="checkbox" id="analyticsConsent" aria-describedby="statsHelp" autocomplete="off"></label>
+      <small id="statsHelp" data-copy="privacy">PostHog 会处理 IP 地址和浏览器信息。统计不用 Cookie，随时可关闭。</small>
     </div>
     <div class="resources">
-<a id="feedback" target="_blank" rel="noopener noreferrer" href="mailto:stone1551@gmail.com?subject=Borrowing%20Shade" data-copy="feedback">意见反馈</a>
+<a id="feedback" target="_blank" rel="noopener noreferrer" href="mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback" data-copy="feedback">意见反馈</a>
       <a href="./LICENSE.txt" target="_blank" rel="noopener noreferrer" data-copy="playTerms">试玩许可</a>
+      <a href="./PRIVACY.txt" target="_blank" rel="noopener noreferrer" data-copy="privacyLink">隐私说明</a>
     </div>
     <button type="submit"><span data-copy="done">完成</span></button>
   </form>
