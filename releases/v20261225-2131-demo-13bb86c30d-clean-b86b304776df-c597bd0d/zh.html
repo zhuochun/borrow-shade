@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hans" data-entry="zh">
+<head>
+<meta charset="utf-8"><meta name="build-id" content="v20261225-2131-demo-13bb86c30d-clean-b86b304776df-c597bd0d"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="../assets/site/bfd44674d7de31bd24296587/">
+<style>html[data-release-wait] body{visibility:hidden;background:#263b30}</style>
+<script>document.documentElement.setAttribute("data-release-wait","")</script>
+<link rel="manifest" href="./app-zh.webmanifest">
+<title>踩影子 · Borrowing Shade</title>
+<meta name="description" content="新加坡的午后，和阿晴一起踩着影子走街串巷，沿途盖章，准时赴约。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="踩影子">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_SG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.bicrement.com/borrowing-shade/zh/">
+<link rel="alternate" hreflang="en" href="https://www.bicrement.com/borrowing-shade/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.bicrement.com/borrowing-shade/zh/">
+<link rel="alternate" hreflang="x-default" href="https://www.bicrement.com/borrowing-shade/">
+<meta property="og:url" content="https://www.bicrement.com/borrowing-shade/zh/">
+<meta property="og:title" content="踩影子 · Borrowing Shade">
+<meta property="og:description" content="新加坡的午后，和阿晴一起踩着影子走街串巷，沿途盖章，准时赴约。">
+<meta property="og:image" content="https://www.bicrement.com/borrowing-shade/assets/site/bfd44674d7de31bd24296587/share-zh.jpg">
+<meta property="og:image:alt" content="《踩影子》封面。阿晴按着草帽，身后是新加坡河畔的彩色店屋。">
+<meta name="twitter:title" content="踩影子 · Borrowing Shade">
+<meta name="twitter:description" content="新加坡的午后，和阿晴一起踩着影子走街串巷，沿途盖章，准时赴约。">
+<meta name="twitter:image" content="https://www.bicrement.com/borrowing-shade/assets/site/bfd44674d7de31bd24296587/share-zh.jpg">
+<meta name="twitter:image:alt" content="《踩影子》封面。阿晴按着草帽，身后是新加坡河畔的彩色店屋。">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<script>window.gameConfig={"publicUrl":"https://www.bicrement.com/borrowing-shade/","version":"v20261225-2131-demo","kitForms":{"zh":"https://bicrement.kit.com/167320fced/index.js","en":"https://bicrement.kit.com/b400089f9e/index.js"},"feedbackUrl":"mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback","itchUrl":"","posthog":{"token":"phc_oDxCoaNFA2Yc7Awn4BgzE95ASLGtqFdVWisnnrUEHLun","host":"https://us.i.posthog.com"}}</script>
+<link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
+
+
+
+</head>
+<body>
+<main id="game" class="cover">
+<div id="notice" role="status" hidden></div>
+<canvas id="map" tabindex="-1" data-label="map" aria-label="点地面走，长按跑。双指横拖或拖动鼠标转视角，方向键或 WASD 移动，按住 Shift 跑。"></canvas>
+<div id="hud">
+  <div class="vitals"><svg aria-hidden="true" viewBox="0 0 26 24"><path d="M13 22Q1 14 1 7C1 1 9-2 13 5C18-2 25 1 25 7Q25 14 13 22" fill="#d4563d"/><path d="M5 8Q5 5 8 5" fill="none" stroke="#fff2d2" stroke-linecap="round" stroke-width="2"/></svg><div id="bar" role="meter" aria-valuemin="0" aria-valuemax="100" data-label="energy" aria-label="体力"><div id="fill"></div></div><span id="stamp"></span></div>
+  <div id="dial"><svg id="sunDial" role="img" viewBox="0 0 154 36" data-label="progress" aria-label="赴约倒计时">
+    <path d="M10 28 Q77 -9 144 28" fill="none" stroke="#fff6db" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="10" cy="28" r="2.5" fill="#fff6db"/>
+    <path id="flag" d="M144 29V10l-12 4 12 4" fill="#ff7755" stroke="#fff3ca" stroke-width="2"/>
+    <g id="sun" stroke-linecap="round"><circle r="5.8" fill="#ffc82a" stroke="#fffde6" stroke-width="1.6"/><path d="M0-8V-10M0 8V10M8 0H10M-8 0H-10M6 6l1 1M-6-6l-1-1M-6 6l-1 1M6-6l1-1" stroke="#fff5c1" stroke-width="1.6"/></g>
+  </svg></div>
+  <div id="lateNote" hidden></div>
+  <div class="map-note">
+    <svg id="mini" viewBox="0 0 410 355" role="img" data-label="mini" aria-label="散步地图"></svg>
+    <button id="pause" data-label="pause" aria-label="暂停散步" title="暂停散步"><svg viewBox="0 0 34 42" aria-hidden="true">
+      <path d="M2 1h30v39L17 33 2 40Z" stroke="#1d544d" fill="#32675e"/>
+      <path d="M6 2v32M28 2v32" stroke="#a7c4ae" stroke-dasharray="2 2"/>
+      <path d="M14 12v10m6-10v10" stroke="#fff7df" stroke-width="3.5" stroke-linecap="round"/>
+    </svg></button>
+  </div>
+  <span id="pin" hidden aria-hidden="true"></span>
+  <div id="target"><small><span id="place"></span><span id="cooling" data-copy="cooling" hidden>Cooling down</span></small></div>
+  <div id="hint" hidden></div>
+</div>
+<aside id="postcard" aria-labelledby="photoTitle" hidden>
+  <b id="photoTitle" class="visually-hidden"></b>
+  <div id="print">
+    <canvas id="paper" width="1800" height="1560" role="img"></canvas>
+    <canvas id="paperCode" aria-hidden="true" hidden></canvas>
+    <canvas id="seal" width="440" height="440" aria-hidden="true" hidden></canvas>
+  </div>
+  <div class="mail">
+    <span id="develop" role="status" aria-live="polite"></span>
+    <span id="caption"></span>
+    <button id="collect"></button>
+    <button id="savePhoto" class="save"><span data-copy="save">保存明信片</span></button>
+  </div>
+</aside>
+<img id="summer" alt="" fetchpriority="high">
+
+<div id="layer" hidden>
+  <article id="panel" role="dialog" aria-modal="true" aria-labelledby="headline">
+    <div id="tag"></div>
+    <div id="ink">
+      <div id="street"></div>
+      <svg id="pen" viewBox="0 0 230 90" aria-hidden="true" focusable="false">
+        <g transform="translate(9 18) rotate(13 26 30)" stroke="#215b4f" stroke-linejoin="round">
+          <path d="M31 3 9 24 8 46l22-3L50 21Z" fill="#e7bb65" stroke-width="2"/>
+          <path d="m9 45 13-15m-4 13 18-17m-26 7 16-15" fill="none"/>
+          <circle cx="23" cy="29" r="3" fill="#215b4f"/>
+          <path d="M30 6 45 0l13 12-8 13Z" fill="#256b59" stroke-width="2"/>
+          <path d="m31 9 16 15" stroke="#fff0bf" stroke-width="2"/>
+        </g>
+        <path id="inkLine" d="M14 59C43 84 92 24 113 41S71 79 88 51Q103 23 159 51" fill="none" stroke="#215b4f" stroke-width="2.6" stroke-linecap="round" pathLength="100"/>
+        <circle cx="14" cy="59" r="2.4" fill="#215b4f"/>
+        <circle cx="25" cy="75" r="1.8" fill="#215b4f"/>
+      </svg>
+      <div id="dispatch">
+        <div id="inkNote" role="status" aria-live="polite" aria-atomic="true"></div>
+        <svg id="departureSeal" viewBox="-41 -41 82 82" fill="none" stroke="#b73e25" aria-hidden="true" focusable="false">
+          <circle r="38" stroke-width="2.5" fill="#fff6db"/>
+          <circle r="34" stroke-dasharray="2 2"/>
+          <circle cx="9" cy="-9" r="12" fill="#edb14e" stroke="none"/>
+          <path id="sealMark" transform="translate(0 10)" stroke-linejoin="round" stroke-width="2.5"/>
+          <path d="M-15 16h30m-22 4H8" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <h1 id="headline"></h1>
+    <div id="art"></div>
+    <div id="copy"></div>
+    
+    <div id="review" hidden></div>
+    <div id="catalog" hidden></div>
+    <button id="action"></button>
+    <button id="souvenir" class="save" hidden><span data-copy="saveRoute">保存路线明信片</span></button>
+    <details id="chapterNews" hidden>
+      <summary data-copy="subscribe">订阅新章来信</summary>
+      <p data-copy="letter">新章节上线时，发邮件通知你。</p>
+      <div class="chapter-mail"></div>
+    </details>
+    <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg><span data-copy="settings">手账设置</span></button>
+    <div id="record"></div>
+    <button id="again" hidden><span data-copy="again">按原时间重新出发</span></button>
+    <button id="back"><span data-copy="cover">回到封面</span></button>
+    <button id="quickLang" hidden>EN / 中文</button>
+  </article>
+</div>
+</main>
+<dialog id="memoryCard" aria-labelledby="cardTitle">
+  <form method="dialog">
+    <img alt="" id="cardStamp">
+    <canvas id="cardMark" aria-hidden="true"></canvas>
+    <h2 id="cardTitle"></h2>
+    <p id="cardMessage"></p>
+    <button data-copy="closeCard">回到手账</button>
+  </form>
+</dialog>
+<dialog id="options" aria-labelledby="optTitle">
+  <form id="preferences" method="dialog">
+    <h2 id="optTitle"><span data-copy="settings">手账设置</span></h2>
+    <label><span data-copy="language">语言</span><select id="language">
+      <option value="auto" data-copy="auto">自动选择</option>
+      <option value="en" lang="en">English</option>
+      <option value="zh" lang="zh-Hans">简体中文</option>
+    </select></label>
+    <label><span data-copy="sound">脚步声与音效</span><input type="range" id="sound" min="0" max="100" data-label="sound" aria-label="脚步声与音效"></label>
+    <label><span data-copy="ambient">街头环境音</span><input type="range" id="ambient" min="0" max="100" data-label="ambient" aria-label="街头环境音"></label>
+    <label><span data-copy="motion">减少动效</span><input type="checkbox" id="reduced"></label>
+    <div hidden>
+      <label><span data-copy="consent">试玩统计</span><input type="checkbox" id="analyticsConsent" aria-describedby="statsHelp" autocomplete="off"></label>
+      <small id="statsHelp" data-copy="privacy">统计不用 Cookie ，仅用于改善游戏体验。</small>
+    </div>
+    <div class="resources">
+<a id="feedback" target="_blank" rel="noopener noreferrer" href="mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback" data-copy="feedback">意见反馈</a>
+      <a href="./LICENSE.txt" target="_blank" rel="noopener noreferrer" data-copy="playTerms">试玩许可</a>
+      <a href="./PRIVACY.txt" target="_blank" rel="noopener noreferrer" data-copy="privacyLink">隐私说明</a>
+    </div>
+    <button type="submit"><span data-copy="done">完成</span></button>
+  </form>
+</dialog>
+<dialog id="photoSheet" aria-labelledby="sheetNote">
+  <img id="photoPreview" alt="">
+  <p id="sheetNote"><span data-copy="sheet">长按图片，选择保存。</span></p>
+  <form method="dialog"><button type="submit"><span data-copy="close">关闭预览</span></button></form>
+</dialog>
+<template id="gameScripts"><link rel="stylesheet" href="./game.css">
+<link rel="stylesheet" href="./sun.css">
+<link rel="stylesheet" href="./passport.css"><script>(()=>{{let t=function(){if(r===e.length)return;const s=e[(o+r++)%e.length];n.src="./summer-"+s+".webp"};var m=t;const n=document.getElementById("summer"),e=["breeze","bouquet","hill"],o=Math.floor(Math.random()*e.length);let r=0;n.addEventListener("error",t),t()}})();
+</script><script src="./i18n.js"></script>
+<script src="./rules.js"></script>
+<script src="./walk.js"></script></template>
+<script>(()=>{const m=document.querySelector('meta[name="build-id"]').content,h=new URL("../../../",document.baseURI),C=document.documentElement.dataset.entry;let a,d,u=0,p="home";async function f(t){const o=new AbortController,e=setTimeout(()=>o.abort(),2500);try{return await t(o.signal)}finally{clearTimeout(e)}}async function w(t){const o=new URL("version.json",h);o.searchParams.set("check",Date.now());const e=await fetch(o,{cache:"no-store",signal:t});if(!e.ok)return;const{id:r}=await e.json();if(typeof r=="string"&&/^[a-zA-Z0-9][a-zA-Z0-9._-]{1,120}$/.test(r))return r}function y(){const t=document.getElementById("releaseUpdate");if(!a||a===m||!["home","contents","mission","won","late","tired"].includes(p)){t&&(t.hidden=!0);return}const o=document.documentElement.lang.startsWith("zh"),e=t||document.body.appendChild(document.createElement("aside"));t||(e.id="releaseUpdate",e.append(document.createElement("span"),document.createElement("button")),e.firstChild.setAttribute("role","status"),e.lastChild.type="button",e.lastChild.onclick=()=>location.reload());const r=o?["\u65B0\u7248\u5DF2\u5C31\u7EEA","\u5237\u65B0\u66F4\u65B0"]:["An update is ready.","Refresh to update"];e.firstChild.textContent!==r[0]&&(e.firstChild.textContent=r[0]),e.lastChild.textContent!==r[1]&&(e.lastChild.textContent=r[1]),e.hidden=!1}function i(t=!1){location.protocol==="file:"||document.hidden||d||!t&&Date.now()-u<15e3||(u=Date.now(),d=f(w).then(o=>{o&&(a=o),y()}).catch(()=>{}).finally(()=>{d=void 0}))}async function E(){if(location.protocol!=="file:"&&!document.documentElement.hasAttribute("data-release-loaded"))try{const n=await f(async c=>{if(a=await w(c),!a||a===m)return;const s=await fetch(new URL("releases/"+a+"/"+C+".html",h),{signal:c});if(s.ok)return s.text()});if(n?.includes('<meta name="build-id" content="'+a+'">')){document.open(),document.write(n.replace("<html ","<html data-release-loaded ")),document.close();return}}catch{}u=Date.now(),window.releaseUpdates=n=>{p=n,y(),["won","late","tired"].includes(n)?i(!0):(n==="home"||n==="contents")&&i()},window.addEventListener("pageshow",n=>{n.persisted&&i()}),document.addEventListener("visibilitychange",()=>i()),location.protocol!=="file:"&&setInterval(i,45e3);const t=document.querySelector("#gameScripts").content,o=[...t.querySelectorAll("link")].map(n=>{const c=n.cloneNode(),s=new Promise(l=>{c.onload=c.onerror=l});return document.head.append(c),s}),e=document.createElement("script");e.textContent=t.querySelector("script:not([src])").textContent,document.body.append(e),await Promise.all(o),document.documentElement.removeAttribute("data-release-wait");const r=[...t.querySelectorAll("script[src]")].map(n=>{const c=document.createElement("script");c.async=!1,c.src=n.getAttribute("src");const s=new Promise((l,b)=>{c.onload=l,c.onerror=b});return document.body.append(c),s});try{await Promise.all(r)}catch{i(!0)}}E();})();
+</script>
+</body>
+</html>

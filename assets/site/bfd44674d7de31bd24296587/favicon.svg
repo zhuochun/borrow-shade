@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+
+
+<g transform="rotate(-17 16 16)">
+<ellipse cx="15.4" cy="19" rx="15" ry="6" fill="#ffb117" stroke="#cf7106" stroke-width=".7"/>
+<path fill="#ffda50" d="M6 18V15C6 1 25 0 26 15V18Q16 23 6 18"/>
+<path fill="#ee3822" d="M6 12Q16 16 26 12V18Q16 22 6 18Z"/>
+<g transform="translate(21 16) scale(1.08)"><g fill="#fff9e7"><ellipse rx="2" ry="5"/><ellipse rx="2" ry="5" transform="rotate(60)"/><ellipse rx="2" ry="5" transform="rotate(-60)"/></g><circle r="1.8" fill="#ffa511"/></g></g>
+</svg>

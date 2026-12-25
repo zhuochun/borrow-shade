@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" preserveAspectRatio="none" fill="none" stroke="#729879" stroke-width=".8">
+  <defs>
+    <path id="petal" d="M0 0Q-9-6 0-14Q9-6 0 0ZM0-3V-11"/>
+    <g id="flower">
+      <use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
+      <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+      <circle r="3" fill="#fff6df"/>
+    </g>
+    <g id="corner">
+      <use href="#flower" transform="translate(22 22) rotate(22.5)"/>
+      <path d="M13 61V32Q36 36 32 13H61M13 54Q28 51 18 41Q12 50 18 50Q24 49 28 38L39 28Q49 24 50 18Q50 12 41 18Q51 28 54 13M31 31L37 37"/>
+    </g>
+    <g id="edge">
+      <use href="#corner"/><use href="#corner" transform="translate(400) scale(-1 1)"/>
+      <path d="M42 10H165L173 15H182L186 11M358 10H235L227 15H218L214 11"/>
+      <use href="#flower" transform="translate(200 12) scale(.78)"/>
+    </g>
+  </defs>
+  <rect x="10" y="10" width="380" height="500" rx="6"/>
+  <path d="M13 53V467M387 53V467"/>
+  <use href="#edge"/><use href="#edge" transform="translate(0 520) scale(1 -1)"/>
+</svg>

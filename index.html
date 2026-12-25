@@ -1,8 +1,11 @@
 <!doctype html>
 <html lang="en" data-entry="en">
 <head>
-<meta charset="utf-8"><meta name="build-id" content="v20261225-1928-demo-cbc3da84c8-clean-215e58bd2f05-f1c3c97b"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="build-id" content="v20261225-2131-demo-13bb86c30d-clean-b86b304776df-c597bd0d"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="./assets/site/bfd44674d7de31bd24296587/">
+<style>html[data-release-wait] body{visibility:hidden;background:#263b30}</style>
+<script>document.documentElement.setAttribute("data-release-wait","")</script>
 <link rel="manifest" href="./app-en.webmanifest">
 <title>Borrowing Shade</title>
 <meta name="description" content="A summer afternoon in Singapore. Follow Qing from shadow to shadow, collect stamps and meet a friend on time.">
@@ -18,22 +21,22 @@
 <meta property="og:url" content="https://www.bicrement.com/borrowing-shade/">
 <meta property="og:title" content="Borrowing Shade">
 <meta property="og:description" content="A summer afternoon in Singapore. Follow Qing from shadow to shadow, collect stamps and meet a friend on time.">
-<meta property="og:image" content="https://www.bicrement.com/borrowing-shade/share-en.jpg">
+<meta property="og:image" content="https://www.bicrement.com/borrowing-shade/assets/site/bfd44674d7de31bd24296587/share-en.jpg">
 <meta property="og:image:alt" content="Borrowing Shade. Qing holds on to her straw hat by a row of colourful riverside shophouses in Singapore.">
 <meta name="twitter:title" content="Borrowing Shade">
 <meta name="twitter:description" content="A summer afternoon in Singapore. Follow Qing from shadow to shadow, collect stamps and meet a friend on time.">
-<meta name="twitter:image" content="https://www.bicrement.com/borrowing-shade/share-en.jpg">
+<meta name="twitter:image" content="https://www.bicrement.com/borrowing-shade/assets/site/bfd44674d7de31bd24296587/share-en.jpg">
 <meta name="twitter:image:alt" content="Borrowing Shade. Qing holds on to her straw hat by a row of colourful riverside shophouses in Singapore.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<script>window.gameConfig={"publicUrl":"https://www.bicrement.com/borrowing-shade/","version":"v20261225-1928-demo","kitForms":{"zh":"https://bicrement.kit.com/167320fced/index.js","en":"https://bicrement.kit.com/b400089f9e/index.js"},"feedbackUrl":"mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback","itchUrl":"","posthog":{"token":"phc_oDxCoaNFA2Yc7Awn4BgzE95ASLGtqFdVWisnnrUEHLun","host":"https://us.i.posthog.com"}}</script>
+<script>window.gameConfig={"publicUrl":"https://www.bicrement.com/borrowing-shade/","version":"v20261225-2131-demo","kitForms":{"zh":"https://bicrement.kit.com/167320fced/index.js","en":"https://bicrement.kit.com/b400089f9e/index.js"},"feedbackUrl":"mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback","itchUrl":"","posthog":{"token":"phc_oDxCoaNFA2Yc7Awn4BgzE95ASLGtqFdVWisnnrUEHLun","host":"https://us.i.posthog.com"}}</script>
 <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
-<link rel="stylesheet" href="./game.css">
-<link rel="stylesheet" href="./sun.css">
-<link rel="stylesheet" href="./passport.css">
+
+
+
 </head>
 <body>
 <main id="game" class="cover">
@@ -64,6 +67,7 @@
   <b id="photoTitle" class="visually-hidden"></b>
   <div id="print">
     <canvas id="paper" width="1800" height="1560" role="img"></canvas>
+    <canvas id="paperCode" aria-hidden="true" hidden></canvas>
     <canvas id="seal" width="440" height="440" aria-hidden="true" hidden></canvas>
   </div>
   <div class="mail">
@@ -74,8 +78,7 @@
   </div>
 </aside>
 <img id="summer" alt="" fetchpriority="high">
-<script>(()=>{{let t=function(){if(r===e.length)return;const s=e[(o+r++)%e.length];n.src="./summer-"+s+".webp"};var m=t;const n=document.getElementById("summer"),e=["breeze","bouquet","hill"],o=Math.floor(Math.random()*e.length);let r=0;n.addEventListener("error",t),t()}})();
-</script>
+
 <div id="layer" hidden>
   <article id="panel" role="dialog" aria-modal="true" aria-labelledby="headline">
     <div id="tag"></div>
@@ -119,12 +122,6 @@
     </details>
     <button id="settings"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h4m5 0h9M3 12h10m5 0h3M3 18h4m5 0h9"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/></svg><span data-copy="settings">Settings</span></button>
     <div id="record"></div>
-    <div id="playNotice" hidden>
-      <span role="status" data-copy="statsNotice">Play stats are on</span>
-      <a href="./PRIVACY.txt" target="_blank" rel="noopener noreferrer" data-copy="privacyLink">Privacy</a>
-      <button id="stopStats" aria-describedby="statsHelp" data-copy="statsStop">Turn off</button>
-      <button id="dismissStats" data-label="statsDismiss" aria-label="Dismiss notice">×</button>
-    </div>
     <button id="again" hidden><span data-copy="again">Restart at the same time</span></button>
     <button id="back"><span data-copy="cover">Back to cover</span></button>
     <button id="quickLang" hidden>EN / 中文</button>
@@ -153,7 +150,7 @@
     <label><span data-copy="motion">Reduce motion</span><input type="checkbox" id="reduced"></label>
     <div hidden>
       <label><span data-copy="consent">Play statistics</span><input type="checkbox" id="analyticsConsent" aria-describedby="statsHelp" autocomplete="off"></label>
-      <small id="statsHelp" data-copy="privacy">PostHog processes your IP address and browser details without analytics cookies. Turn off at any time.</small>
+      <small id="statsHelp" data-copy="privacy">We use these cookieless statistics only to improve the game.</small>
     </div>
     <div class="resources">
 <a id="feedback" target="_blank" rel="noopener noreferrer" href="mailto:stone1551@gmail.com?subject=Borrowing%20Shade%20Feedback" data-copy="feedback">Send feedback</a>
@@ -168,8 +165,13 @@
   <p id="sheetNote"><span data-copy="sheet">Press and hold the image to save it.</span></p>
   <form method="dialog"><button type="submit"><span data-copy="close">Close preview</span></button></form>
 </dialog>
-<script src="./i18n.js"></script>
+<template id="gameScripts"><link rel="stylesheet" href="./game.css">
+<link rel="stylesheet" href="./sun.css">
+<link rel="stylesheet" href="./passport.css"><script>(()=>{{let t=function(){if(r===e.length)return;const s=e[(o+r++)%e.length];n.src="./summer-"+s+".webp"};var m=t;const n=document.getElementById("summer"),e=["breeze","bouquet","hill"],o=Math.floor(Math.random()*e.length);let r=0;n.addEventListener("error",t),t()}})();
+</script><script src="./i18n.js"></script>
 <script src="./rules.js"></script>
-<script src="./walk.js"></script>
+<script src="./walk.js"></script></template>
+<script>(()=>{const m=document.querySelector('meta[name="build-id"]').content,h=new URL("../../../",document.baseURI),C=document.documentElement.dataset.entry;let a,d,u=0,p="home";async function f(t){const o=new AbortController,e=setTimeout(()=>o.abort(),2500);try{return await t(o.signal)}finally{clearTimeout(e)}}async function w(t){const o=new URL("version.json",h);o.searchParams.set("check",Date.now());const e=await fetch(o,{cache:"no-store",signal:t});if(!e.ok)return;const{id:r}=await e.json();if(typeof r=="string"&&/^[a-zA-Z0-9][a-zA-Z0-9._-]{1,120}$/.test(r))return r}function y(){const t=document.getElementById("releaseUpdate");if(!a||a===m||!["home","contents","mission","won","late","tired"].includes(p)){t&&(t.hidden=!0);return}const o=document.documentElement.lang.startsWith("zh"),e=t||document.body.appendChild(document.createElement("aside"));t||(e.id="releaseUpdate",e.append(document.createElement("span"),document.createElement("button")),e.firstChild.setAttribute("role","status"),e.lastChild.type="button",e.lastChild.onclick=()=>location.reload());const r=o?["\u65B0\u7248\u5DF2\u5C31\u7EEA","\u5237\u65B0\u66F4\u65B0"]:["An update is ready.","Refresh to update"];e.firstChild.textContent!==r[0]&&(e.firstChild.textContent=r[0]),e.lastChild.textContent!==r[1]&&(e.lastChild.textContent=r[1]),e.hidden=!1}function i(t=!1){location.protocol==="file:"||document.hidden||d||!t&&Date.now()-u<15e3||(u=Date.now(),d=f(w).then(o=>{o&&(a=o),y()}).catch(()=>{}).finally(()=>{d=void 0}))}async function E(){if(location.protocol!=="file:"&&!document.documentElement.hasAttribute("data-release-loaded"))try{const n=await f(async c=>{if(a=await w(c),!a||a===m)return;const s=await fetch(new URL("releases/"+a+"/"+C+".html",h),{signal:c});if(s.ok)return s.text()});if(n?.includes('<meta name="build-id" content="'+a+'">')){document.open(),document.write(n.replace("<html ","<html data-release-loaded ")),document.close();return}}catch{}u=Date.now(),window.releaseUpdates=n=>{p=n,y(),["won","late","tired"].includes(n)?i(!0):(n==="home"||n==="contents")&&i()},window.addEventListener("pageshow",n=>{n.persisted&&i()}),document.addEventListener("visibilitychange",()=>i()),location.protocol!=="file:"&&setInterval(i,45e3);const t=document.querySelector("#gameScripts").content,o=[...t.querySelectorAll("link")].map(n=>{const c=n.cloneNode(),s=new Promise(l=>{c.onload=c.onerror=l});return document.head.append(c),s}),e=document.createElement("script");e.textContent=t.querySelector("script:not([src])").textContent,document.body.append(e),await Promise.all(o),document.documentElement.removeAttribute("data-release-wait");const r=[...t.querySelectorAll("script[src]")].map(n=>{const c=document.createElement("script");c.async=!1,c.src=n.getAttribute("src");const s=new Promise((l,b)=>{c.onload=l,c.onerror=b});return document.body.append(c),s});try{await Promise.all(r)}catch{i(!0)}}E();})();
+</script>
 </body>
 </html>
