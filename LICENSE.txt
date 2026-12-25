@@ -1,0 +1,30 @@
+Borrowing Shade / 踩影子
+Personal Play License / 个人试玩许可
+
+All rights reserved except as expressly granted below.
+
+You may play the game for personal, non-commercial enjoyment, including
+making the local copies needed to run it. You may share the official game
+link and the postcards and journals exported by the game for personal,
+non-commercial purposes.
+
+Unless permitted by applicable law or separately authorized by the rights
+holder in writing, you may not modify the game or its code, create derivative
+versions, redistribute or rehost the game, extract and reuse its assets,
+or commercially exploit the game, its code or its assets.
+
+These terms apply only to rights held by the game's rights holders.
+Third-party components retain their own licenses, including Three.js,
+fflate, qrcode-generator, fonts and, when included, PostHog.
+
+除下列明确授权外，保留所有权利。
+
+允许个人以非商业目的游玩本游戏，并为运行游戏进行必要的本地复制。
+允许个人以非商业目的分享官方游戏链接以及游戏导出的明信片和手账。
+
+除适用法律允许或权利人另行书面授权外，未经许可不得修改游戏或代码、
+制作衍生版本、再分发或另行托管游戏、提取并复用素材，或将游戏、代码
+及素材用于商业用途。
+
+本许可仅适用于游戏权利人享有的权利。第三方组件仍适用各自的许可，
+包括 Three.js、fflate、qrcode-generator、字体和随包提供时的 PostHog。

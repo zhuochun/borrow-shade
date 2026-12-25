@@ -172,6 +172,276 @@
       "bytes": 480044,
       "recommendedGain": 0.45,
       "description": "阴影下骑楼与树荫清凉氛围（10s 无缝循环：静谧微风+树叶+远风铃）"
+    },
+    {
+      "file": "ct-street.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 21.5,
+      "bytes": 1032044,
+      "recommendedGain": 1,
+      "description": "店屋街巷与远处人声"
+    },
+    {
+      "file": "ct-heat.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 6.2,
+      "bytes": 297644,
+      "recommendedGain": 1,
+      "description": "日晒下的蝉鸣"
+    },
+    {
+      "file": "ct-leaves.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 3.2,
+      "bytes": 153644,
+      "recommendedGain": 1,
+      "description": "树荫下的风和叶子"
+    },
+    {
+      "file": "ct-bus.wav",
+      "bus": "ambience",
+      "loop": false,
+      "durationSec": 4.08,
+      "bytes": 195884,
+      "recommendedGain": 1,
+      "description": "沿街驶过的巴士"
+    },
+    {
+      "file": "ct-cups.wav",
+      "bus": "ambience",
+      "loop": false,
+      "durationSec": 2.6,
+      "bytes": 124844,
+      "recommendedGain": 1,
+      "description": "茶杯与碗碟轻碰"
+    },
+    {
+      "file": "ct-pant.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.78,
+      "bytes": 37484,
+      "recommendedGain": 1,
+      "description": "晒热后短促呼吸"
+    },
+    {
+      "file": "ct-relief.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.25,
+      "bytes": 60044,
+      "recommendedGain": 1,
+      "description": "躲进阴凉后轻呼一口气"
+    },
+    {
+      "file": "ct-shoe-1.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-2.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-3.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-4.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-5.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-6.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-7.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-8.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-shoe-9.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.198,
+      "bytes": 9548,
+      "recommendedGain": 1,
+      "description": "帆布鞋轻踩石板"
+    },
+    {
+      "file": "ct-print.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 0.54,
+      "bytes": 25964,
+      "recommendedGain": 1,
+      "description": "相机快门与滑纸"
+    },
+    {
+      "file": "ct-seal.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.4,
+      "bytes": 67244,
+      "recommendedGain": 1,
+      "description": "木章落纸与翻页"
+    },
+    {
+      "file": "ct-tea.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.72,
+      "bytes": 82604,
+      "recommendedGain": 1,
+      "description": "倒凉茶与瓷杯轻碰"
+    },
+    {
+      "file": "ct-market.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 14.14,
+      "bytes": 678764,
+      "recommendedGain": 1,
+      "description": "牛车水食阁里交叠的人声"
+    },
+    {
+      "file": "ct-cat.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.35,
+      "bytes": 64844,
+      "recommendedGain": 1,
+      "description": "橘猫短短叫了一声"
+    },
+    {
+      "file": "walk-finish.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 3.2,
+      "bytes": 153644,
+      "recommendedGain": 1,
+      "description": "集章完成的短乐句"
+    },
+    {
+      "file": "kg-lane.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 19.73,
+      "bytes": 947084,
+      "recommendedGain": 1,
+      "description": "甘榜格南小巷里的店声与远处说话声"
+    },
+    {
+      "file": "kg-palm.wav",
+      "bus": "ambience",
+      "loop": true,
+      "durationSec": 7.62,
+      "bytes": 365804,
+      "recommendedGain": 1,
+      "description": "巴索拉街棕榈叶迎风摩擦"
+    },
+    {
+      "file": "kg-cloth.wav",
+      "bus": "ambience",
+      "loop": false,
+      "durationSec": 2.15,
+      "bytes": 103244,
+      "recommendedGain": 1,
+      "description": "布庄摊开一匹布的窸窣声"
+    },
+    {
+      "file": "kg-coffee.wav",
+      "bus": "ambience",
+      "loop": false,
+      "durationSec": 2.08,
+      "bytes": 99884,
+      "recommendedGain": 1,
+      "description": "咖啡店蒸汽与轻碰杯声"
+    },
+    {
+      "file": "kg-lamp.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.87,
+      "bytes": 89804,
+      "recommendedGain": 1,
+      "description": "彩灯玻璃片的清脆颤响"
+    },
+    {
+      "file": "kg-kopi.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 1.87,
+      "bytes": 89804,
+      "recommendedGain": 1,
+      "description": "搅动冰咖啡时玻璃杯里的冰块"
+    },
+    {
+      "file": "kg-voices.wav",
+      "bus": "ambience",
+      "loop": false,
+      "durationSec": 2.88,
+      "bytes": 138284,
+      "recommendedGain": 1,
+      "description": "店里传来的交谈声"
+    },
+    {
+      "file": "walk-close.wav",
+      "bus": "sfx",
+      "loop": false,
+      "durationSec": 2.45,
+      "bytes": 117644,
+      "recommendedGain": 1,
+      "description": "未能赴约时轻叹、翻纸和合上手账"
     }
   ]
 }
